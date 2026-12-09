@@ -1,0 +1,15 @@
+--- a/smali_classes2/P5/e.smali
++++ b/smali_classes2/P5/e.smali
+@@ -454,11 +454,5 @@
+     return-void
+ 
+     :catch_0
+-    move-exception p0
+-
+-    new-instance p1, Ljava/lang/RuntimeException;
+-
+-    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+-
+-    throw p1
++    return-void
+ .end method
