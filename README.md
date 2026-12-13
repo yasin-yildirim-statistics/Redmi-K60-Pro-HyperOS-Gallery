@@ -14,3 +14,7 @@ Clean, camera-safe **HyperOS Gallery (`4.3.1.15-global`)** + **MiMediaEditor (`2
 1. Flash `MiuiCore_v7.0_Socrates_Fix.zip` in **KernelSU Next / Magisk / APatch** and reboot.
 2. Install **HyperOS Gallery (`4.3.1.15-global`)** and **MiMediaEditor (`2.3.0.9.1-global`)**.
 3. **HyperOS Camera**, **BSG GCam**, **Stock Camera**, and **HyperOS Gallery** will all work together with zero crashes.
+
+## Related Redmi K60 Pro (`socrates`) Projects
+- **HyperOS 3 Camera Port (Android 17 AOSP):** [Redmi-K60-Pro-Hyperos-Camera](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-Hyperos-Camera)
+- **Google Camera (BSG MGC 9.6) Max Quality Config:** [Redmi-K60-Pro-GCam-Config](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-GCam-Config)

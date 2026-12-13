@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3.1 (`MiuiCore v7.0-socrates-1.2`)
+- **Root Manager Action Button (`action.sh`):** Tapping the **Action** button in Magisk / KernelSU Next / APatch now opens the GitHub repository directly in your browser.
+- **OTA Module Updates (`updateJson`):** Full in-app update & changelog support for Magisk / KernelSU Next / APatch.
+
 ## v1.3 (`MiuiCore v7.0-socrates-1.1`)
 - Added **De-Googled HyperOS Gallery (`4.3.1.15`)** smali patch (`patches/0001-disable-google-photos-sync-and-banners.patch`) disabling Google Photos backup banners, connect dialogs, and background sync hooks.
 - Added **MiMediaEditor (`2.3.0.9.1`)** Android 17 `ResourcesManager` smali fix (`patches/0002-fix-mediaeditor-android17-resourcesmanager.patch`).
