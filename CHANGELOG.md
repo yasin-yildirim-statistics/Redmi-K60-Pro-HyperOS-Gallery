@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.0
+- Merged camera-safe MiuiCore, HyperOS Gallery 4.3.1.15, and Android 17 fixed MiMediaEditor 2.3.0.9.1 into a single flashable module so Gallery never disappears after module updates.
+- Added interactive volume-key installer during flashing:
+  - Choose between full MiuiCore + HyperOS Gallery + Media Editor or MiuiCore only.
+  - Choose between De-Googled Gallery or Stock Gallery with Google Photos integration.
+- Added standalone `MiuiGallery_4.3.1.15_GooglePhotos.apk` addon to Releases for users who want to switch back to Google Photos integration anytime.
+
 ## v1.3.1 (`MiuiCore v7.0-socrates-1.2`)
 - **Root Manager Action Button (`action.sh`):** Tapping the **Action** button in Magisk / KernelSU Next / APatch now opens the GitHub repository directly in your browser.
 - **OTA Module Updates (`updateJson`):** Full in-app update & changelog support for Magisk / KernelSU Next / APatch.

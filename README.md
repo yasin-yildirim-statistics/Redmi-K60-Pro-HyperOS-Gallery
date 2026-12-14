@@ -1,20 +1,22 @@
-﻿# Redmi K60 Pro (`socrates`) — HyperOS Gallery & Media Editor for AOSP (Android 17)
+﻿# HyperOS Gallery & MiuiCore for Redmi K60 Pro
 
-Clean, camera-safe **HyperOS Gallery (`4.3.1.15-global`)** + **MiMediaEditor (`2.3.0.9.1-global`)** + patched **`MiuiCore v7.0`** for **Redmi K60 Pro (`socrates` / Snapdragon 8 Gen 2 / Adreno 740)** on Android 17 AOSP ROMs (LineageOS 24, crDroid 17).
+All-in-one Magisk, KernelSU, KernelSU Next, and APatch module bringing HyperOS Gallery 4.3.1.15, MiMediaEditor 2.3.0.9.1, and camera-safe MiuiCore to Redmi K60 Pro on Android 17 AOSP ROMs like LineageOS 24 and crDroid 17.
 
-## Root Causes Fixed in `MiuiCore_v7.0_Socrates_Fix.zip`
-1. **All Cameras Crashing (`SIGSEGV` in `GPUOpenCL::Initialize -> libgsl.so`)**:
-   - Upstream `MiuiCore v7.0` injects legacy Xiaomi Mi 9 (Adreno 640) `/vendor/lib64/` OpenCL libs (`libllvm-qcom.so`, `libbccQTI.so`, `librs_adreno_sha1.so`).
-   - **Fix:** Stripped all `/vendor` and `system_10`/`system_15` overrides and `camerax-vendor-extensions.jar`.
-2. **HyperOS Camera Black Screen (`MCAM_CTARequester` -> `com.miui.securitycenter` not found)**:
-   - Upstream `MiuiCore`'s `service.sh` sets `resetprop -n ro.miui.ui.version.code 14`, which tricks HyperOS 3 Camera into thinking it's on stock MIUI/HyperOS and blocking Camera2 until `com.miui.securitycenter` (`SYSTEM_PERMISSION_DECLARE`) runs.
-   - **Fix:** Disabled `resetprop -n ro.miui.ui.version.code 14` in `service.sh` and stripped legacy `MiuiBooster.jar` & `miui-framework.jar`, keeping only `micloud-sdk`, `com.miui.core`, `com.miui.system`, and `libmiuinative.so` needed by HyperOS Gallery & MiMediaEditor.
+## What is included
+- **Camera-safe MiuiCore:** Strips legacy Adreno 640 vendor OpenCL libraries and CTA prop conflicts so HyperOS Camera, GCam, and Stock Camera all work at full resolution alongside HyperOS Gallery.
+- **Interactive installer:** Use the volume keys while flashing to pick:
+  1. **Full bundle** (MiuiCore + HyperOS Gallery + Media Editor) or **MiuiCore only**
+  2. **De-Googled Gallery** (no Google Photos banners or sync prompts) or **Stock Gallery** with Google Photos integration
+- **Android 17 Media Editor fix:** Patches `ResourcesManager` reflection crash in `MiMediaEditor` so photo editing works cleanly on Android 17.
+- **OTA updates & Action button:** Supports in-app updates via `updateJson` and opens this repository from the root manager Action button.
 
 ## Installation
-1. Flash `MiuiCore_v7.0_Socrates_Fix.zip` in **KernelSU Next / Magisk / APatch** and reboot.
-2. Install **HyperOS Gallery (`4.3.1.15-global`)** and **MiMediaEditor (`2.3.0.9.1-global`)**.
-3. **HyperOS Camera**, **BSG GCam**, **Stock Camera**, and **HyperOS Gallery** will all work together with zero crashes.
+1. Download `Socrates_HyperOS_Gallery_v2.0.zip` from **Releases** (or update directly from KernelSU Next / Magisk).
+2. Flash the zip and follow the on-screen volume key prompts.
+3. Reboot.
 
-## Related Redmi K60 Pro (`socrates`) Projects
-- **HyperOS 3 Camera Port (Android 17 AOSP):** [Redmi-K60-Pro-Hyperos-Camera](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-Hyperos-Camera)
-- **Google Camera (BSG MGC 9.6) Max Quality Config:** [Redmi-K60-Pro-GCam-Config](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-GCam-Config)
+> Want Google Photos integration later without reflashing? Download the standalone `MiuiGallery_4.3.1.15_GooglePhotos.apk` addon from **Releases**.
+
+## Related Redmi K60 Pro Projects
+- **HyperOS 3 Camera Port:** [Redmi-K60-Pro-Hyperos-Camera](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-Hyperos-Camera)
+- **Google Camera BSG MGC 9.6 Config:** [Redmi-K60-Pro-GCam-Config](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-GCam-Config)
