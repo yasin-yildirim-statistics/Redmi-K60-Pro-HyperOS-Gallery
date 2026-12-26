@@ -1,5 +1,8 @@
 # Changelog
 
+## v2.1
+- Added touchscreen **KernelSU / KernelSU Next / APatch WebUI** (`webroot/index.html`) to switch between **HyperCore Fix Only**, **De-Googled Gallery**, and **Stock Gallery** with one tap and trigger an in-app OTA update immediately.
+
 ## v2.0
 - Renamed MiuiCore Fix to HyperCore Fix and split releases into 3 clean flashable packages:
   - `HyperCore_Fix_v2.0.zip` — HyperCore Fix only
