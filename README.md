@@ -22,5 +22,6 @@ Pick the package that fits your setup from **Releases**:
 3. Reboot.
 
 ## Related Redmi K60 Pro Projects
+- **All Redmi K60 Pro (`socrates`) Mods Hub:** [Ryuketh-Redmi-K60-Pro-Mods](https://github.com/yasin-yildirim-statistics/Ryuketh-Redmi-K60-Pro-Mods)
 - **Unofficial HyperOS 3 Camera Port:** [Redmi-K60-Pro-Hyperos-Camera](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-Hyperos-Camera)
 - **Google Camera BSG MGC 9.6 Config:** [Redmi-K60-Pro-GCam-Config](https://github.com/yasin-yildirim-statistics/Redmi-K60-Pro-GCam-Config)
